@@ -1,0 +1,86 @@
+/* Core FinTech Dark Theme */
+.stApp {
+    background-color: #0f172a; /* Slate 900 */
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Typography Overrides */
+.stApp, .stApp p, .stApp label, .stMarkdown p {
+    color: #cbd5e1 !important; 
+}
+
+h1 {
+    color: #ffffff !important;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    color: #f1f5f9 !important;
+    font-weight: 600;
+}
+
+hr {
+    border-color: #334155;
+}
+
+/* Sleek Input Controls */
+.stSlider, div[data-baseweb="select"] {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* Actuarial Calculate Button */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%); /* Emerald Green */
+    color: #ffffff !important; 
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
+}
+
+.stButton > button:active {
+    transform: translateY(1px);
+}
+
+/* Result Dashboard Card */
+.stSuccess {
+    background: rgba(16, 185, 129, 0.05);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-left: 6px solid #10b981;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.stSuccess h3 {
+    color: #94a3b8 !important;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Force the dollar amount to pop */
+.stSuccess h1 {
+    color: #34d399 !important; /* Bright electric green for the money */
+    margin: 10px 0 0 0;
+    font-size: 3rem;
+}
